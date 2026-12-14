@@ -12,7 +12,7 @@ Classifies IMDB movie reviews as positive or negative using Naive Bayes and Logi
 
 2\. Install the requirements: `pip install -r requirements.txt`
 
-3\. Run: `python sentiment\_analysis.py`
+3. Run: `python sentiment_analysis.py`
 
 
 
